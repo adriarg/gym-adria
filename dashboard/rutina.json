@@ -342,41 +342,10 @@
     "peso_min": 0
   },
   {
-    "id": "M3",
-    "dia": "Lunes",
-    "bloque": "Pierna",
-    "orden": 5,
-    "fase": 1,
-    "ejercicio": "Peso muerto rumano con mancuernas",
-    "maquina": "MANCUERNAS 2–50 KG",
-    "hevy": "Romanian Deadlift (Dumbbell)",
-    "musculo": "Isquios",
-    "zona": "Isquios y glúteo en estiramiento",
-    "series": 2,
-    "reps": "8–10",
-    "descanso": "2–3 min",
-    "nota": "Una mancuerna en cada mano delante de los muslos. Rodillas un poco dobladas y quietas; echa el culo atrás con las mancuernas rozando las piernas y la espalda recta. Baja hasta notar tirón detrás del muslo (poco más abajo de la rodilla) y sube apretando glúteo. Aprieta dorsales y abdomen antes de bajar: el 23-11, apretándolo, no molestó la lumbar. En Hevy, el peso es la suma de las dos mancuernas (30 = 15 + 15). Tu nota: «creo que he mejorado técnica». Cambiado el 26-11: sustituye al rumano con barra (no te gusta la barra). Plan B (30-11): en Mast no hay máquina de rumano. Si la lumbar vuelve a molestar, cambia a la extensión de espalda a 45° (BACK EXTENSION, HAMMER STRENGTH) con la espalda recta, bisagra de cadera y una mancuerna al pecho.",
-    "principal": [
-      "isq_largos",
-      "glut_max"
-    ],
-    "secundario": [
-      "erectores",
-      "aductores",
-      "ante_flex"
-    ],
-    "foto": "mancuernas-uretano-2-50-kg",
-    "calentamiento": "1 serie de 10 con unos dos tercios del peso, despacio",
-    "esfuerzo": "Deja 2–3 reps en reserva: va quinto, con las piernas ya cansadas; aquí manda la técnica.",
-    "peso_inicial": 30,
-    "incremento": 4,
-    "peso_min": 0
-  },
-  {
     "id": "M7",
     "dia": "Lunes",
     "bloque": "Pierna",
-    "orden": 6,
+    "orden": 5,
     "fase": 3,
     "ejercicio": "Crunch en máquina",
     "maquina": "MTS ABDOMINAL CRUNCH (HAMMER STRENGTH)",
@@ -405,7 +374,7 @@
     "id": "M4",
     "dia": "Lunes",
     "bloque": "Pierna",
-    "orden": 7,
+    "orden": 6,
     "fase": 2,
     "ejercicio": "Extensión de cuádriceps",
     "maquina": "MTS LEG EXTENSION (HAMMER STRENGTH)",
