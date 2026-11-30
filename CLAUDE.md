@@ -7,6 +7,7 @@ Habla siempre en español y tutea. Adrià no es programador: explícale los resu
 - Ex-corredor fuerte: 10K 35:49, media maratón 1:18:38. Ya no quiere correr tanto; como mucho un rodaje suave a la semana.
 - Principiante en el gimnasio: Mast Fitness (Barcelona) desde el 2026-11-02. Entrena lunes, martes, jueves y viernes, sin límite de tiempo por sesión.
 - Prioridad: tren superior, sobre todo brazos. Las piernas solo para compensar; está contento con ellas.
+- Lo que quiere (en sus palabras, 2026-11-30): «hacer un poco de todo, pero con más énfasis en upper y aún más énfasis en brazos/pecho». Corre 3–4 rodajes al mes de 10 km a 5:20 min/km desde hace 4 años (gemelo y sóleo ya los trabaja corriendo).
 - Dispuesto a ganar algo de peso. Proteína objetivo 120–140 g/día (whey de Decathlon: 30 g = 21 g de proteína, 113 kcal). Creatina Creapure 3 g/día.
 - No quiere medirse con cinta: se hace fotos a diario. El progreso se mide con fotos + pesos y reps.
 - Odia el "vendehumo": todo consejo debe tener respaldo de evidencia (doble progresión, series efectivas = directas + ½ indirectas, proteína 1,6–2,2 g/kg, 1RM estimado con Epley).
