@@ -184,5 +184,17 @@
   "id": "—",
   "cambio": "Regla única de objetivos por prioridad: Alta 10–12 series/semana, Media 6–8, Mantener 4, No necesaria 0",
   "motivo": "Propuesta de Adrià. Con unas 10 series por semana un músculo crece bien y a partir de ahí cada serie extra aporta menos (Schoenfeld 2017; Pelland 2024); con unas 4 se mantiene. Pecho queda a 8 de 10: se sube en el bloque 2."
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "M11",
+  "cambio": "Se añade la extensión de espalda a 45° (Back Extension, Hammer Strength) el lunes: 2 × 12–15, sin peso al principio",
+  "motivo": "Lumbar a «Mantener». Las molestias venían de la carga pesada con barra; fortalecer la lumbar con carga controlada ayuda más que el reposo (Hayden 2021, Cochrane). El lunes, porque el martes es torso."
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "—",
+  "cambio": "Tríceps cabeza medial: prioridad Alta → Media",
+  "motivo": "Es profunda y no se ve; trabaja en cualquier extensión de codo y ya va a 11 series. No cambia ningún ejercicio."
  }
 ]
