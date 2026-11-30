@@ -236,7 +236,7 @@
     "series": 3,
     "reps": "8–12",
     "descanso": "2 min (entre piernas, 30 s)",
-    "nota": "Pie de atrás apoyado en el banco con el empeine. Paso largo: al bajar, la rodilla de delante no se va hacia dentro. Tronco un poco inclinado hacia delante para que trabaje más el glúteo. Empieza siempre por la pierna más floja y haz las mismas reps con la otra. El peso es el de cada mancuerna. Las series de 0 kg márcalas como calentamiento en Hevy (máximo 1 por pierna). En Hevy apunta cada pierna como una serie (3 por pierna = 6 series). Tu nota: «30 segundos entre piernas».",
+    "nota": "Pie de atrás apoyado en el banco con el empeine. Paso largo: al bajar, la rodilla de delante no se va hacia dentro. Tronco un poco inclinado hacia delante para que trabaje más el glúteo. Empieza siempre por la pierna más floja y haz las mismas reps con la otra. El peso es el de cada mancuerna. Las series de 0 kg márcalas como calentamiento en Hevy (máximo 1 por pierna). En Hevy apunta cada pierna como una serie (3 por pierna = 6 series). Tu nota: «30 segundos entre piernas». 30-11: 24 kg × 12 en las 6 series: la próxima, 26 kg.",
     "principal": [
       "vastos",
       "glut_max"
@@ -267,7 +267,7 @@
     "series": 3,
     "reps": "10–12",
     "descanso": "2 min",
-    "nota": "Pies en la parte alta de la plataforma, a la anchura de las caderas. Baja hasta que la rodilla se acerque al pecho sin que se levante el culo del respaldo, y empuja con los talones. No bloquees las rodillas arriba. Apunta solo los discos.",
+    "nota": "Pies en la parte alta de la plataforma, a la anchura de las caderas. Baja hasta que la rodilla se acerque al pecho sin que se levante el culo del respaldo, y empuja con los talones. No bloquees las rodillas arriba. Apunta solo los discos. 30-11: 130 × 14 en las 3 (por encima del rango): la próxima, 140 kg.",
     "principal": [
       "glut_max",
       "isq_largos"
@@ -297,7 +297,7 @@
     "series": 3,
     "reps": "10–12",
     "descanso": "90 s",
-    "nota": "Inclínate un poco hacia delante para estirar más. Pies flexionados hacia ti y tensos: con eso rindes mucho más. Asiento hacia atrás.",
+    "nota": "Inclínate un poco hacia delante para estirar más. Pies flexionados hacia ti y tensos: con eso rindes mucho más. Asiento hacia atrás. 30-11: 63,5 × 12-12-12: la próxima, 66 kg.",
     "principal": [
       "isq_largos",
       "isq_bfc"
@@ -326,7 +326,7 @@
     "series": 2,
     "reps": "8–12",
     "descanso": "2–3 min",
-    "nota": "Baja todo lo que puedas con la espalda pegada al respaldo. Nunca al fallo: si te salen más de 12, sube peso en vez de seguir. En Hevy, el peso es la suma de los dos lados, sin los 36,7 kg de la máquina. Tu nota: «me he pasado en la 1a».",
+    "nota": "Baja todo lo que puedas con la espalda pegada al respaldo. Nunca al fallo: si te salen más de 12, sube peso en vez de seguir. En Hevy, el peso es la suma de los dos lados, sin los 36,7 kg de la máquina. Tu nota: «me he pasado en la 1a». 30-11: hiciste 3 series (45 × 12-12-13); son 2. La próxima, 50 kg y solo 2 series.",
     "principal": [
       "vastos",
       "glut_max"
@@ -349,13 +349,13 @@
     "fase": 2,
     "ejercicio": "Extensión de espalda a 45°",
     "maquina": "BACK EXTENSION (HAMMER STRENGTH)",
-    "hevy": "Back Extension (Hyperextension)",
+    "hevy": "Back Extension (Weighted Hyperextension)",
     "musculo": "Isquios",
     "zona": "Erectores de la columna (lumbar) y glúteo, con poca carga y controlada",
     "series": 2,
     "reps": "12–15",
     "descanso": "90 s",
-    "nota": "Banco inclinado a 45°. Ajusta el cojín para que su borde quede justo debajo del hueso de la cadera (así puedes doblarte por la cadera sin que el cojín te corte). Talones apoyados contra el rodillo de abajo. Brazos cruzados sobre el pecho. Aprieta abdomen y glúteo antes de empezar. Baja doblándote por la cadera con la espalda recta y en bloque, hasta notar tirón detrás del muslo; sube en 2 s hasta quedar en línea recta con las piernas. No subas más allá de la línea recta: arquear la lumbar arriba no suma y es lo que molesta. Sin peso hasta que hagas 2 × 15 fáciles; luego, un disco pequeño abrazado al pecho. Si notas molestia en la lumbar, para ese día y díselo a Claude. Añadido el 30-11: fortalecer la lumbar con carga controlada ayuda más que no hacer nada (Hayden 2021).",
+    "nota": "Banco inclinado a 45°. Ajusta el cojín para que su borde quede justo debajo del hueso de la cadera (así puedes doblarte por la cadera sin que el cojín te corte). Talones apoyados contra el rodillo de abajo. Brazos cruzados sobre el pecho. Aprieta abdomen y glúteo antes de empezar. Baja doblándote por la cadera con la espalda recta y en bloque, hasta notar tirón detrás del muslo; sube en 2 s hasta quedar en línea recta con las piernas. No subas más allá de la línea recta: arquear la lumbar arriba no suma y es lo que molesta. Sin peso hasta que hagas 2 × 15 fáciles; luego, un disco pequeño abrazado al pecho. Si notas molestia en la lumbar, para ese día y díselo a Claude. Añadido el 30-11: fortalecer la lumbar con carga controlada ayuda más que no hacer nada (Hayden 2021). 30-11: 1 serie de 15 sin peso; son 2 series.",
     "principal": [
       "erectores",
       "glut_max"
@@ -413,7 +413,7 @@
     "series": 2,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Última serie al fallo. Para 1 s arriba con la pierna estirada en cada rep.",
+    "nota": "Última serie al fallo. Para 1 s arriba con la pierna estirada en cada rep. 30-11: 65 × 15 y 13: sigue con 65 hasta hacer 15 en las dos.",
     "principal": [
       "recto_fem",
       "vastos"
