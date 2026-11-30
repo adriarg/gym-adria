@@ -342,10 +342,39 @@
     "peso_min": 0
   },
   {
-    "id": "M7",
+    "id": "M11",
     "dia": "Lunes",
     "bloque": "Pierna",
     "orden": 5,
+    "fase": 2,
+    "ejercicio": "Extensión de espalda a 45°",
+    "maquina": "BACK EXTENSION (HAMMER STRENGTH)",
+    "hevy": "Back Extension (Hyperextension)",
+    "musculo": "Isquios",
+    "zona": "Erectores de la columna (lumbar) y glúteo, con poca carga y controlada",
+    "series": 2,
+    "reps": "12–15",
+    "descanso": "90 s",
+    "nota": "Banco inclinado a 45°. Ajusta el cojín para que su borde quede justo debajo del hueso de la cadera (así puedes doblarte por la cadera sin que el cojín te corte). Talones apoyados contra el rodillo de abajo. Brazos cruzados sobre el pecho. Aprieta abdomen y glúteo antes de empezar. Baja doblándote por la cadera con la espalda recta y en bloque, hasta notar tirón detrás del muslo; sube en 2 s hasta quedar en línea recta con las piernas. No subas más allá de la línea recta: arquear la lumbar arriba no suma y es lo que molesta. Sin peso hasta que hagas 2 × 15 fáciles; luego, un disco pequeño abrazado al pecho. Si notas molestia en la lumbar, para ese día y díselo a Claude. Añadido el 30-11: fortalecer la lumbar con carga controlada ayuda más que no hacer nada (Hayden 2021).",
+    "principal": [
+      "erectores",
+      "glut_max"
+    ],
+    "secundario": [
+      "isq_largos"
+    ],
+    "foto": "back-extension",
+    "calentamiento": "",
+    "esfuerzo": "Deja 3 reps en reserva: aquí manda el control, no el cansancio.",
+    "peso_inicial": 0,
+    "incremento": 2.5,
+    "peso_min": 0
+  },
+  {
+    "id": "M7",
+    "dia": "Lunes",
+    "bloque": "Pierna",
+    "orden": 6,
     "fase": 3,
     "ejercicio": "Crunch en máquina",
     "maquina": "MTS ABDOMINAL CRUNCH (HAMMER STRENGTH)",
@@ -374,7 +403,7 @@
     "id": "M4",
     "dia": "Lunes",
     "bloque": "Pierna",
-    "orden": 6,
+    "orden": 7,
     "fase": 2,
     "ejercicio": "Extensión de cuádriceps",
     "maquina": "MTS LEG EXTENSION (HAMMER STRENGTH)",

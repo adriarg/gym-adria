@@ -144,7 +144,7 @@ test('«¿y ahora?»: sigue el orden y, si está ocupada, no repite músculo', (
   assert.equal(sig([], []), 'M9');                    // nada ocupado: su orden
   assert.equal(sig(['M9'], ['M10']), 'M2');           // prensa ocupada tras la búlgara: curl femoral (no repite glúteo/cuádriceps)
   assert.equal(sig(['M9'], ['M10', 'M2']), 'M1');     // si todo choca, mejor un pesado que el crunch antes de tiempo
-  assert.equal(sig(['M9'], ['M10', 'M2', 'M1', 'M3', 'M4']), 'M7'); // el crunch solo si no queda otra
-  assert.equal(sig(['M9', 'M10', 'M2', 'M1', 'M3', 'M7', 'M4'], []), null); // terminado
+  assert.equal(sig(['M9'], ['M10', 'M2', 'M1', 'M11', 'M4']), 'M7'); // el crunch solo si no queda otra
+  assert.equal(sig(['M9', 'M10', 'M2', 'M1', 'M11', 'M7', 'M4'], []), null); // terminado
   for (const r of rutina) assert.ok([1, 2, 3].includes(r.fase), r.id + ' sin fase');
 });
