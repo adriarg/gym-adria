@@ -73,15 +73,15 @@
     "bloque": "Torso A",
     "orden": 3,
     "fase": 1,
-    "ejercicio": "Press inclinado iso-lateral",
-    "maquina": "ISO-LATERAL INCLINE PRESS (HAMMER STRENGTH)",
-    "hevy": "Iso-Lateral Chest Press (Machine)",
+    "ejercicio": "Press inclinado",
+    "maquina": "SUPER INCLINE PRESS (HAMMER STRENGTH)",
+    "hevy": "Incline Chest Press (Machine)",
     "musculo": "Pecho",
     "zona": "Pecho alto (porción clavicular)",
     "series": 2,
     "reps": "8–12",
     "descanso": "2 min",
-    "nota": "Piernas abiertas en V contra el soporte de abajo y escápulas atrás y abajo, así trabaja el pecho y no el hombro. Baja hasta notar el estiramiento del pecho. Banco a la altura 7. Tu nota: «¿ejercicio repetido con el primero?». Respuesta: se parece (los dos son press de pecho), pero aquí el respaldo va más tumbado y empujas hacia arriba en diagonal, así que carga más el pecho alto. Que lo notes parecido es normal.",
+    "nota": "La misma máquina que el viernes (cambiada el 1-12: con la iso-lateral inclinada no tenías claro qué parte trabajaba y la notabas igual que el press del 1). Hoy va tercera, así que usa algo menos que el viernes: 35 kg y, si la 2ª serie cae de 8, 30 kg. Mismo peso en las 2 series con 1–2 en reserva. Espalda pegada al respaldo y escápulas atrás y abajo, así trabaja el pecho y no el hombro. Baja hasta notar el pecho estirado. En la última serie, cuando ya no salga la rep completa, puedes hacer 2–4 medias reps en la mitad de abajo. Si está ocupada, plan B: ISO-LATERAL INCLINE PRESS (HAMMER STRENGTH).",
     "principal": [
       "pec_clav"
     ],
@@ -91,10 +91,10 @@
       "tri_lateral",
       "tri_medial"
     ],
-    "foto": "iso-lateral-incline-press",
-    "calentamiento": "1 serie de 6 reps con la mitad del peso para ajustar la máquina",
+    "foto": "super-incline-press",
+    "calentamiento": "1 serie de 8 reps con unos dos tercios del peso de trabajo",
     "esfuerzo": "Deja 1–2 reps en reserva en todas las series.",
-    "peso_inicial": 15,
+    "peso_inicial": 35,
     "incremento": 2.5,
     "peso_min": 0
   },
