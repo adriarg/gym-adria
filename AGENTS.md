@@ -41,6 +41,7 @@ Habla siempre en español y tutea. Adrià no es programador: explícale los resu
 - Cambio de días aplicado el 2026-11-21 (vale desde el lunes 2026-11-23), porque hay menos cola. Rodaje suave mejor el sábado (no el miércoles, que va antes de la pierna del jueves).
 - 2026-11-19: en el High Row le duelen las manos y a veces para antes por eso (no por la espalda): probar correas o agarre más relajado.
 - 2026-11-13: en la sentadilla con barra le duele el apoyo de la barra en la espalda. En los fondos usa cinturón y el asiento al 12.
+- PENDIENTE (2026-12-01): tríceps del martes (L7). Ese día hizo jalón de tríceps en polea («Triceps Pushdown», 20 kg × 14 ×3) en vez de la extensión sobre la cabeza: se lo enseñó una amiga, le gustó mucho y la de sobre la cabeza le resulta «un poco molesta». Propuesta dada: martes pushdown (cabezas lateral y medial), jueves sigue V11 sobre la cabeza (cabeza larga en estiramiento; Maeo 2023). Falta que diga qué le molesta (codo, hombro o postura) y si hacemos el cambio. Los fondos V1 del jueves siguen (su amiga preguntó si los dejaba: no).
 - No tiene Hevy Pro, así que no hay API de Hevy: las rutinas en Hevy las cambia él a mano. Cuando cambies un ejercicio, recuérdale qué tocar en Hevy (el nombre exacto está en el campo `hevy`).
 
 - Rutinas públicas de Hevy (enlaces hevy.com/routine/ID): la página no trae los datos; se leen con `curl -H "x-api-key: shelobs_hevy_web" https://api.hevyapp.com/routine_with_short_id/ID` (clave pública de la web de Hevy). El entorno tiene hevy.com permitido desde el 2026-11-16.
