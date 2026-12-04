@@ -238,9 +238,7 @@ dash.draw('rutina-dia', (ul) => {
     if (r.drop != null) { const d = el('p', 'mg-drop'); d.append(el('b', null, '🔥 DROP SET 🔥 '), 'Última serie: al fallo → baja el peso → otra vez al fallo. Máx. 2 bajadas, nunca por debajo de la mitad. ' + r.drop); nota.append(d); }
     if (sg && sg.ult_series && sg.ult_series.length) {
       linea('Último entreno (' + Number(sg.ultima_fecha.slice(8)) + '-' + Number(sg.ultima_fecha.slice(5, 7)) + ')');
-      const ul = el('ul', 'mg-ult');
-      sg.ult_series.forEach((t) => ul.append(el('li', null, t)));
-      nota.append(ul);
+      sg.ult_series.forEach((t) => linea('', '• ' + t)); // viñeta escrita: así sale al copiarlo en Hevy
     }
     linea('Técnica', mark('span', 'rutina', w, 'nota', r.nota));
     fila('En Hevy', mark('span', 'rutina', w, 'hevy', r.hevy, 'mg-code'));
