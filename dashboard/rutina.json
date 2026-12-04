@@ -149,7 +149,7 @@
     "series": 5,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Pecho siempre pegado al soporte: sin apoyo deja de valer. Sube con los codos, sin encoger los hombros. Apunta el peso total que marca la máquina. Son 5 series. Móvil en el imán (tu nota). Drop set opcional en la última serie: máximo 2 bajadas y nunca por debajo de la mitad del peso.",
+    "nota": "Pecho siempre pegado al soporte: sin apoyo deja de valer. Sube con los codos, sin encoger los hombros. Apunta el peso total que marca la máquina. Son 5 series. Móvil en el imán (tu nota).",
     "principal": [
       "del_lat"
     ],
@@ -162,7 +162,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 20,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": ""
   },
   {
     "id": "L6",
@@ -178,7 +179,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Banco ancho: codos apoyados en los laterales, quietos y por detrás del cuerpo. Sube solo hasta el codo a 90°: lo que hace crecer es la parte de abajo, con el bíceps estirado (Pedrosa 2022). Baja lento hasta casi estirar. Apunta la suma de las dos mancuernas. Drop set opcional en la última serie: máximo 2 bajadas y nunca por debajo de la mitad del peso. Solo si tienes las mancuernas ligeras al lado.",
+    "nota": "Banco ancho: codos apoyados en los laterales, quietos y por detrás del cuerpo. Sube solo hasta el codo a 90°: lo que hace crecer es la parte de abajo, con el bíceps estirado (Pedrosa 2022). Baja lento hasta casi estirar. Apunta la suma de las dos mancuernas.",
     "principal": [
       "bic_larga"
     ],
@@ -191,7 +192,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 8,
     "incremento": 4,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "Solo si tienes las mancuernas ligeras al lado."
   },
   {
     "id": "L7",
@@ -207,7 +209,7 @@
     "series": 5,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Polea a la altura de la barbilla, cuerda doble larga, palmas mirándose y manos pegadas a las bolas. De espaldas, 1–2 pasos, un pie adelantado y el tronco inclinado 30–45°. Codos junto a las orejas, apuntando al frente. Empuja hacia delante y un poco arriba, siguiendo el brazo, y abre la cuerda al final. Vuelve en 2–3 s hasta notar el tríceps estirado y para 1 s. Abdomen y glúteo apretados: la lumbar no se arquea. Si molesta el hombro o la lumbar, sentado con respaldo vertical y polea abajo; si molesta el codo, a una mano. Cambia el pie adelantado en cada serie. Drop set opcional en la última serie: máximo 2 bajadas y nunca por debajo de la mitad del peso.",
+    "nota": "Polea a la altura de la barbilla, cuerda doble larga, palmas mirándose y manos pegadas a las bolas. De espaldas, 1–2 pasos, un pie adelantado y el tronco inclinado 30–45°. Codos junto a las orejas, apuntando al frente. Empuja hacia delante y un poco arriba, siguiendo el brazo, y abre la cuerda al final. Vuelve en 2–3 s hasta notar el tríceps estirado y para 1 s. Abdomen y glúteo apretados: la lumbar no se arquea. Si molesta el hombro o la lumbar, sentado con respaldo vertical y polea abajo; si molesta el codo, a una mano. Cambia el pie adelantado en cada serie.",
     "principal": [
       "tri_larga"
     ],
@@ -220,7 +222,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 12.5,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "Ej.: 16 → 12 → 8."
   },
   {
     "id": "M9",
@@ -568,7 +571,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Mismo peso en las 3 series. Abre despacio: lo que más hace crecer es la parte con el pecho estirado. No hace falta aguantar con las manos juntas; si pausas, 1 s con los brazos abiertos. Drop set opcional en la última serie: máximo 2 bajadas y nunca por debajo de la mitad del peso.",
+    "nota": "Mismo peso en las 3 series. Abre despacio: lo que más hace crecer es la parte con el pecho estirado. No hace falta aguantar con las manos juntas; si pausas, 1 s con los brazos abiertos.",
     "principal": [
       "pec_est",
       "pec_cost"
@@ -582,7 +585,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 40,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": ""
   },
   {
     "id": "J6",
@@ -598,7 +602,7 @@
     "series": 3,
     "reps": "12–20",
     "descanso": "60–90 s",
-    "nota": "Pecho contra el respaldo y brazos casi estirados. Palmas abiertas apoyadas en la barra metálica, mirando a los lados: no cojas el mango. Un solo peso para las 3 series. Drop set opcional en la última serie: máximo 2 bajadas y nunca por debajo de la mitad del peso.",
+    "nota": "Pecho contra el respaldo y brazos casi estirados. Palmas abiertas apoyadas en la barra metálica, mirando a los lados: no cojas el mango. Un solo peso para las 3 series.",
     "principal": [
       "del_post"
     ],
@@ -612,7 +616,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 15,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": ""
   },
   {
     "id": "J7",
@@ -689,7 +694,7 @@
     "series": 3,
     "reps": "8–12",
     "descanso": "90 s",
-    "nota": "Asiento con el codo alineado con el eje de giro y las axilas pegadas al cojín: si no, se atasca más a mitad. Sube en 1 s y baja en 2–3 s. Que cueste a mitad es normal; esta máquina carga el bíceps estirado, que es donde más se crece. Mismo peso en las 3. Apunta la suma de las dos pilas. Drop set en la última serie: máximo 2 bajadas y nunca por debajo de la mitad (35 → 25 → 20). Si en el curl martillo pierdes reps, quítalo.",
+    "nota": "Asiento con el codo alineado con el eje de giro y las axilas pegadas al cojín: si no, se atasca más a mitad. Sube en 1 s y baja en 2–3 s. Que cueste a mitad es normal; esta máquina carga el bíceps estirado, que es donde más se crece. Mismo peso en las 3. Apunta la suma de las dos pilas.",
     "principal": [
       "bic_corta",
       "bic_larga"
@@ -703,7 +708,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 12.5,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "Ej.: 35 → 25 → 20. Si en el curl martillo pierdes reps, quítalo."
   },
   {
     "id": "V11",
@@ -719,7 +725,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Polea a la altura de la barbilla, cuerda doble larga, palmas mirándose y manos pegadas a las bolas. De espaldas, 1–2 pasos, un pie adelantado y el tronco inclinado 30–45°. Codos junto a las orejas, apuntando al frente. Empuja hacia delante y un poco arriba, siguiendo el brazo, y abre la cuerda al final. Vuelve en 2–3 s hasta notar el tríceps estirado y para 1 s. Abdomen y glúteo apretados: la lumbar no se arquea. Si molesta el hombro o la lumbar, sentado con respaldo vertical y polea abajo; si molesta el codo, a una mano. Drop set en la última serie: máximo 2 bajadas y nunca por debajo de la mitad (16 → 12 → 8).",
+    "nota": "Polea a la altura de la barbilla, cuerda doble larga, palmas mirándose y manos pegadas a las bolas. De espaldas, 1–2 pasos, un pie adelantado y el tronco inclinado 30–45°. Codos junto a las orejas, apuntando al frente. Empuja hacia delante y un poco arriba, siguiendo el brazo, y abre la cuerda al final. Vuelve en 2–3 s hasta notar el tríceps estirado y para 1 s. Abdomen y glúteo apretados: la lumbar no se arquea. Si molesta el hombro o la lumbar, sentado con respaldo vertical y polea abajo; si molesta el codo, a una mano.",
     "principal": [
       "tri_larga"
     ],
@@ -732,7 +738,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 12.5,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "Ej.: 16 → 12 → 8."
   },
   {
     "id": "V10",
