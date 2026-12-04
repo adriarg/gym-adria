@@ -525,7 +525,8 @@
     "esfuerzo": "Series 1 a 3: deja 1–2 reps en reserva. Última serie: al fallo.",
     "peso_inicial": 5,
     "incremento": 2,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "2 → 1 kg, una sola bajada (por brazo); luego medias reps hasta que no salga ninguna."
   },
   {
     "id": "J4",
