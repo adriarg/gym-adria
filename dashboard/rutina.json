@@ -400,7 +400,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 17.5,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "Si empiezas a empujar con las piernas, para ahí."
   },
   {
     "id": "M4",
@@ -646,7 +647,8 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 17.5,
     "incremento": 2.5,
-    "peso_min": 0
+    "peso_min": 0,
+    "drop": "Si empiezas a empujar con las piernas, para ahí."
   },
   {
     "id": "V8",
