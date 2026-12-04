@@ -198,6 +198,8 @@ dash.calc('sugerencias', {
       const fallo = enTop.some((s) => s.tipo === 'fallo');
       const e1 = Math.max(...dia.map((s) => s.kg * (1 + (s.reps || 0) / 30)));
       const ultimas = fmt(top) + ' kg × ' + reps.join(' · ');
+      // Una línea por serie de trabajo de la última sesión, para el «Último entreno» de la ficha.
+      const ult_series = dia.filter((s) => s.tipo !== 'calentamiento').sort((a, b) => a.serie - b.serie).map((s) => fmt(s.kg) + ' kg × ' + s.reps + (s.tipo === 'fallo' ? ' (fallo)' : s.tipo === 'drop' ? ' (drop set)' : ''));
       // Pesos que existen en la máquina: peso_base + n × incremento (p. ej. 42,5 → 50 → 57,5).
       const rejilla = (x) => { const b = r.peso_base || 0; return b + Math.floor((x - b) / inc + 1e-9) * inc; };
       const pocas = reps.length < r.series;
@@ -217,7 +219,7 @@ dash.calc('sugerencias', {
       const ligeras = series.filter((s) => s.mast && s.ejercicio === r.hevy && s.fecha === fecha && s.serie < primera && s.kg != null && s.kg < top * 0.6).length;
       if (ligeras) consejo += ' La última vez hubo ' + ligeras + (ligeras > 1 ? ' series muy ligeras' : ' serie muy ligera') + ' sin marcar: si era calentamiento, márcala como «Warm-up» en Hevy.';
       if (estancado) consejo +=' Llevas 3 sesiones sin mejorar aquí: respeta el descanso de la ficha y llega cerca del fallo en la última serie. Si la próxima tampoco sube, baja un 10 % el peso y vuelve a subir desde ahí.';
-      return Object.assign(base, {kg: Math.round(kg * 100) / 100, origen: 'historial', ultima_fecha: fecha, ultimas, consejo, estancado});
+      return Object.assign(base, {kg: Math.round(kg * 100) / 100, origen: 'historial', ultima_fecha: fecha, ultimas, ult_series, consejo, estancado});
     });
   }
 });

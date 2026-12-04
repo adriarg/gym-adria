@@ -218,7 +218,6 @@ dash.draw('rutina-dia', (ul) => {
       const v = mark('span', 'sugerencias', w, 'kg', sg.kg == null ? 'Peso corporal' : fKg(sg.kg) + ' kg', 'mg-peso-v');
       v.style.color = c;
       peso.append(v);
-      if (sg.ultimas) peso.append(mark('span', 'sugerencias', w, 'ultimas', 'Última vez: ' + sg.ultimas, 'mg-note'));
       peso.append(mark('span', 'sugerencias', w, 'consejo', sg.consejo, 'mg-note'));
     } else peso.append(el('span', 'mg-peso-v', '—'));
     media.append(peso);
@@ -235,6 +234,12 @@ dash.draw('rutina-dia', (ul) => {
     linea('Calentamiento', r.calentamiento ? mgCalentar(r, kg) : 'no hace falta');
     const work = el('span', 'mg-work', r.series + ' × ' + r.reps + (kg != null ? ' con ' + fKg(kg) + ' kg' : '') + ' · descanso ' + r.descanso + ' · ' + mgReserva(r.esfuerzo));
     linea('', work);
+    if (sg && sg.ult_series && sg.ult_series.length) {
+      linea('Último entreno (' + Number(sg.ultima_fecha.slice(8)) + '-' + Number(sg.ultima_fecha.slice(5, 7)) + ')');
+      const ul = el('ul', 'mg-ult');
+      sg.ult_series.forEach((t) => ul.append(el('li', null, t)));
+      nota.append(ul);
+    }
     linea('Técnica', mark('span', 'rutina', w, 'nota', r.nota));
     fila('En Hevy', mark('span', 'rutina', w, 'hevy', r.hevy, 'mg-code'));
     li.append(top, fotoBox, media, nota, dl);
