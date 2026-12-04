@@ -231,6 +231,7 @@ dash.draw('rutina-dia', (ul) => {
     const cab = el('p', 'mg-hevy-cab', r.maquina + ' — ' + String(r.zona || r.musculo).split(/[:,]/)[0].toUpperCase());
     cab.style.color = c;
     nota.append(cab);
+    linea('ORDEN', '___'); // Adrià lo rellena en Hevy con el orden real del día (cambia si hay máquinas ocupadas)
     linea('Calentamiento', r.calentamiento ? mgCalentar(r, kg) : 'no hace falta');
     const work = el('span', 'mg-work', r.series + ' × ' + r.reps + (kg != null ? ' con ' + fKg(kg) + ' kg' : '') + ' · descanso ' + r.descanso + ' · ' + mgReserva(r.esfuerzo));
     linea('', work);
