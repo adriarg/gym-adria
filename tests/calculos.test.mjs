@@ -73,6 +73,11 @@ test('peso sugerido: dentro del rango → mismo peso', () => {
   assert.ok(!r.estancado);
 });
 
+test('último entreno: una línea por serie de trabajo, sin calentamientos', () => {
+  const r = sug([sesion(1, '2026-11-09', PRESS + '\nSet 1: 10 kg x 10 [Warm-up]\nSet 2: 25 kg x 9\nSet 3: 25 kg x 8 [Failure]\nSet 4: 25 kg x 7 [Drop]')], 'L1');
+  assert.deepEqual([...r.ult_series], ['25 kg × 9', '25 kg × 8 (fallo)', '25 kg × 7 (drop set)']);
+});
+
 test('peso sugerido: solo propone pesos que existen en la máquina del jalón', () => {
   const r = sug([sesion(1, '2026-11-09', 'Lat Pulldown (Cable)\nSet 1: 57.5 kg x 4\nSet 2: 57.5 kg x 3\nSet 3: 57.5 kg x 3')], 'L2');
   const e = ej('L2');
