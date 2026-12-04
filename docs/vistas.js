@@ -234,6 +234,8 @@ dash.draw('rutina-dia', (ul) => {
     linea('Calentamiento', r.calentamiento ? mgCalentar(r, kg) : 'no hace falta');
     const work = el('span', 'mg-work', r.series + ' × ' + r.reps + (kg != null ? ' con ' + fKg(kg) + ' kg' : '') + ' · descanso ' + r.descanso + ' · ' + mgReserva(r.esfuerzo));
     linea('', work);
+    // Campo «drop» (texto, puede ir vacío): el ejercicio admite drop set en la última serie.
+    if (r.drop != null) { const d = el('p', 'mg-drop'); d.append(el('b', null, '🔥 DROP SET 🔥 '), 'Última serie: al fallo → baja el peso → otra vez al fallo. Máx. 2 bajadas, nunca por debajo de la mitad. ' + r.drop); nota.append(d); }
     if (sg && sg.ult_series && sg.ult_series.length) {
       linea('Último entreno (' + Number(sg.ultima_fecha.slice(8)) + '-' + Number(sg.ultima_fecha.slice(5, 7)) + ')');
       const ul = el('ul', 'mg-ult');

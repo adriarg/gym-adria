@@ -111,6 +111,7 @@
 /* Nota del ejercicio en el formato que Adrià copia en Hevy */
 .mg-hevy-nota { margin: 12px 0; padding: 10px 14px; background: var(--mg-soft, rgba(127,127,127,.08)); border-radius: 8px; line-height: 1.5; }
 .mg-hevy-nota p { margin: 2px 0; }
+.mg-hevy-nota .mg-drop { margin: 6px 0; padding: 6px 10px; border-radius: 6px; background: rgba(255,120,0,.14); border-left: 4px solid #ff7a00; }
 .mg-hevy-nota .mg-ult { margin: 0 0 4px; padding-left: 20px; }
 .mg-hevy-cab { font-weight: 800; letter-spacing: .02em; margin-bottom: 6px !important; }
 /* «Ocupada → ¿y ahora?» */
