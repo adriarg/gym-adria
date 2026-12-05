@@ -387,7 +387,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "60–90 s",
-    "nota": "Enrolla la columna; no tires con los brazos. Un solo peso en las 3 series hasta hacer 15 en todas. Si al final empujas con las piernas, termina la serie ahí.",
+    "nota": "Enrolla la columna; no tires con los brazos. Un solo peso en las 3 series hasta hacer 15 en todas. Si al final empujas con las piernas, termina la serie ahí. Sin drop set: llegas al fallo con la lumbar ya cargada (lo probaste y no te gustó).",
     "principal": [
       "recto_abd"
     ],
@@ -400,8 +400,7 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 17.5,
     "incremento": 2.5,
-    "peso_min": 0,
-    "drop": "Si empiezas a empujar con las piernas, para ahí."
+    "peso_min": 0
   },
   {
     "id": "M4",
@@ -512,7 +511,7 @@
     "series": 5,
     "reps": "12–20",
     "descanso": "60–90 s (entre brazos, nada)",
-    "nota": "Polea abajo del todo y un solo mango. De lado a la máquina, tira con el brazo más lejano (el cable pasa por delante del cuerpo). Sube con el codo algo doblado hasta el hombro, sin encoger ni balancearte, y baja despacio. Todas las reps con un brazo y luego con el otro. Las reps finales que no llegan arriba también cuentan. Pesa más de lo que marca por la polea: apunta lo que marca la pila. Mismo peso en todas las series.",
+    "nota": "Polea abajo del todo y un solo mango. De lado a la máquina, tira con el brazo más lejano (el cable pasa por delante del cuerpo). Sube con el codo algo doblado hasta el hombro, sin encoger ni balancearte, y baja despacio. Todas las reps con un brazo y luego con el otro. Las reps finales que no llegan arriba también cuentan. Pesa más de lo que marca por la polea: apunta lo que marca la pila. Mismo peso en todas las series. Codo algo doblado y FIJO toda la serie (lo que importa es que no cambie); si así no llegas a 12, dóblalo menos, como ahora. Entre brazos no descanses: uno descansa mientras trabaja el otro; tras los dos, ~1 min.",
     "principal": [
       "del_lat"
     ],
@@ -542,7 +541,7 @@
     "series": 2,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Empuja con codos y antebrazos, con las manos sueltas: así trabaja solo el dorsal y no te limita el agarre, aunque baje el peso. Recorrido completo, estira bien arriba. Mismo peso en las 2 series.",
+    "nota": "Empuja con codos y antebrazos, con las manos sueltas: así trabaja solo el dorsal y no te limita el agarre, aunque baje el peso. Recorrido completo, estira bien arriba. Mismo peso en las 2 series. Aprendiendo la máquina: deja una serie de 30 kg como calentamiento y haz las 2 de trabajo con el mismo peso.",
     "principal": [
       "dorsal"
     ],
@@ -573,7 +572,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Mismo peso en las 3 series. Abre despacio: lo que más hace crecer es la parte con el pecho estirado. No hace falta aguantar con las manos juntas; si pausas, 1 s con los brazos abiertos.",
+    "nota": "Altura de la máquina: 7. Mismo peso en las 3 series. Abre despacio: lo que más hace crecer es la parte con el pecho estirado. No hace falta aguantar con las manos juntas; si pausas, 1 s con los brazos abiertos.",
     "principal": [
       "pec_est",
       "pec_cost"
@@ -604,7 +603,7 @@
     "series": 3,
     "reps": "12–20",
     "descanso": "60–90 s",
-    "nota": "Pecho contra el respaldo y brazos casi estirados. Palmas abiertas apoyadas en la barra metálica, mirando a los lados: no cojas el mango. Un solo peso para las 3 series.",
+    "nota": "Pecho contra el respaldo y brazos casi estirados. Palmas abiertas apoyadas en la barra metálica, mirando a los lados: no cojas el mango. Un solo peso para las 3 series: no bajes en la 2ª, deja que bajen las reps.",
     "principal": [
       "del_post"
     ],
@@ -635,7 +634,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "60–90 s",
-    "nota": "Enrolla la columna; no tires con los brazos. Un solo peso y las series de la rutina hasta hacer 15 en todas: aunque sea muy duro, no bajes a 10 reps ni añadas series. Si al final empujas con las piernas, termina la serie ahí.",
+    "nota": "Enrolla la columna; no tires con los brazos. Un solo peso y las series de la rutina hasta hacer 15 en todas: aunque sea muy duro, no bajes a 10 reps ni añadas series. Si al final empujas con las piernas, termina la serie ahí. Sin drop set: llegas al fallo con la lumbar ya cargada (lo probaste y no te gustó).",
     "principal": [
       "recto_abd"
     ],
@@ -648,8 +647,7 @@
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 17.5,
     "incremento": 2.5,
-    "peso_min": 0,
-    "drop": "Si empiezas a empujar con las piernas, para ahí."
+    "peso_min": 0
   },
   {
     "id": "V8",
