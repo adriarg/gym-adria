@@ -71,7 +71,7 @@ Habla siempre en español y tutea. Adrià no es programador: explícale los resu
 ## Sesiones y GitHub
 - Adrià autoriza que fusiones tú mismo tus PR (merge) cuando las pruebas pasen, sin esperarle.
 - Todo lo que se aprenda y deba durar va a GitHub (este archivo, `datos/`, `dashboard/`): cada sesión nueva debe arrancar sabiéndolo todo.
-- Cualquier dato nuevo de Adrià, por pequeño que sea (una preferencia, una molestia, una máquina, un cambio de horario…), se apunta en el archivo que toque y se sube a GitHub en ese mismo momento, sin esperar al final de la sesión.
+- Cualquier dato nuevo de Adrià, por pequeño que sea (una preferencia, una molestia, una máquina, un cambio de horario…), se apunta en el archivo que toque y se sube a GitHub en ese mismo momento, sin esperar al final de la sesión. Adrià lo repitió el 2026-12-07 («apunta todo en GitHub, ¡siempre!»): también los pesos recomendados y las respuestas del chat.
 - Si la conversación se hace muy larga y empiezas a olvidar cosas, dile a Adrià que abra una nueva: este archivo y el repo lo guardan todo.
 
 ## Asistente: de Claude Code a Antigravity (2026-12-02)
