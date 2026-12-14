@@ -541,7 +541,7 @@
     "series": 2,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Empuja con codos y antebrazos, con las manos sueltas: así trabaja solo el dorsal y no te limita el agarre, aunque baje el peso. Recorrido completo, estira bien arriba. Mismo peso en las 2 series. Aprendiendo la máquina: deja una serie de 30 kg como calentamiento y haz las 2 de trabajo con el mismo peso. Con 40 kg ya haces 15 al fallo: sube a 45 kg.",
+    "nota": "Empuja con codos y antebrazos, con las manos sueltas: así trabaja solo el dorsal y no te limita el agarre, aunque baje el peso. Recorrido completo, estira bien arriba. Mismo peso en las 2 series. Haz las 2 de trabajo con el mismo peso. Con 40 kg ya haces 15 al fallo: sube a 45 kg.",
     "principal": [
       "dorsal"
     ],
@@ -552,7 +552,7 @@
       "serrato"
     ],
     "foto": "super-pullover",
-    "calentamiento": "",
+    "calentamiento": "1 serie de 10 reps con unos dos tercios del peso de trabajo (30 kg si trabajas con 45)",
     "esfuerzo": "Series 1 y 2: deja 1 rep en reserva. Última serie: al fallo.",
     "peso_inicial": 20,
     "incremento": 2.5,
