@@ -76,7 +76,7 @@ Pendiente: Adrià mandará fotos de más máquinas.
 - Hammer Arm Curl Seated (banco predicador con barra EZ)
 
 ## Tríceps
-- Panatta Three Angles Triceps Machine
+- Panatta Three Angles Triceps Machine — de discos (foto de catálogo que mandó Adrià el 2026-12-17): asiento con respaldo, dos brazos de palanca con apoyo para el antebrazo y agarre; el pasador rojo de arriba elige uno de los 3 ángulos de inicio. Peso propio: pendiente de foto de la etiqueta. Sustituye a V11 mientras dure el corte.
 - Hammer Seated Dip (plate)
 
 ## Poleas
