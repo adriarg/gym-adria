@@ -175,8 +175,7 @@ dash.draw('bloque', (x) => {
   const b = el('b');
   if (n <= 2) { b.textContent = 'Semana ' + Math.max(1, n) + ' de 6. '; x.append(b, 'Estás aprendiendo las máquinas: en todas las series deja 2–3 reps en reserva, aunque la ficha diga otra cosa. Desde la semana 3 sigue el esfuerzo de cada ejercicio.'); }
   else if (n <= 6) { b.textContent = 'Semana ' + n + ' de 6. '; x.append(b, 'Sigue el esfuerzo que marca cada ejercicio y sube peso cuando la ficha te lo diga.'); }
-  else if (n === 7) { b.textContent = 'Semana de descarga. '; x.append(b, 'Haz la mitad de series de cada ejercicio y deja 3 reps en reserva. Es para recuperar.'); }
-  else { b.textContent = 'Bloque 1 terminado. '; x.append(b, 'Pídele a Claude que revise el bloque y prepare el bloque 2.'); }
+  else { b.textContent = 'Bloque 1 terminado. '; x.append(b, 'Sin semana de descarga (no hace falta: sigues progresando). Sigue con la misma rutina y pídele a Claude que revise el bloque y prepare el bloque 2.'); }
 });
 
 dash.draw('rutina-dia', (ul) => {
