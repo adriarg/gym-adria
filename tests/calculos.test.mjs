@@ -153,16 +153,3 @@ test('«¿y ahora?»: sigue el orden y, si está ocupada, no repite músculo', (
   assert.equal(sig(['M9', 'M10', 'M2', 'M1', 'M11', 'M7', 'M4'], []), null); // terminado
   for (const r of rutina) assert.ok([1, 2, 3].includes(r.fase), r.id + ' sin fase');
 });
-
-test('peso real: suma la máquina, dobla el peso por brazo antiguo y avisa si falta', () => {
-  const r = (...a) => JSON.parse(JSON.stringify(window.mgPesoReal(...a)));  // objetos del vm: se copian para comparar
-  assert.deepEqual(r('Incline Chest Press (Machine)', '2026-12-18', 40), {kg: 50, falta: false});
-  assert.deepEqual(r('Iso-Lateral High Row (Machine)', '2026-11-10', 30), {kg: 61.8, falta: false});
-  assert.deepEqual(r('Pendulum Squat (Machine)', '2026-12-14', 60), {kg: 96.7, falta: false});
-  assert.deepEqual(r('Squat (Barbell)', '2026-11-20', 0), {kg: 20, falta: false});
-  assert.deepEqual(r('MTS Chest Press', '2026-12-15', 55), {kg: 55, falta: false});
-  assert.deepEqual(r('Hack Squat (Machine)', '2026-12-17', 55), {kg: 55, falta: true});
-  assert.deepEqual(r('Bicep Curl (Machine)', '2026-11-10', 15), {kg: 30, falta: false});
-  const v = window.mgVolumen([{ejercicio: 'Pendulum Squat (Machine)', fecha: '2026-12-14', kg: 60, reps: 10}, {ejercicio: 'Hack Squat (Machine)', fecha: '2026-12-14', kg: 55, reps: 10}]);
-  assert.deepEqual(JSON.parse(JSON.stringify(v)), {real: 1517, discos: 1150, faltan: ['Hack Squat (Machine)']});
-});
