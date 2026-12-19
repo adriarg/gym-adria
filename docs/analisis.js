@@ -8,43 +8,6 @@
   const fmt = (x) => String(Math.round(x * 100) / 100).replace('.', ',');
   const valor = (s) => (s.kg > 0 && s.reps ? s.kg * (1 + s.reps / 30) : s.reps || s.segundos || 0);
 
-  /* Peso real = discos apuntados + peso propio de la máquina (tabla de datos/equipamiento-mast.md).
-     kg: peso propio por lado; lados: 2 en las iso-laterales (la etiqueta da el peso por brazo); null: aún no lo sabemos.
-     Las de pila de placas, poleas, mancuernas y peso corporal suman 0. Va en orden: gana la primera que encaja. */
-  const MAQUINAS = [
-    [/^Incline Chest Press \(Machine\)/i, 5, 2],         // Super Incline Press
-    [/^Iso-Lateral Chest Press/i, 3.6, 2],               // Iso-Lateral Incline Press
-    [/^Iso-Lateral High Row/i, 0.9, 2],
-    [/^Iso-Lateral Low Row/i, 3.6, 2],
-    [/^Pendulum Squat/i, 36.7, 1],
-    [/\(Barbell\)/i, 20, 1],                             // barra olímpica: apuntaba solo los discos (0 kg = barra sola)
-    [/^(Hack Squat|Leg Press|Hip Thrust|Seated Dip|Pullover \(Machine\)|Three Angle|Curl Predicador|Rear Kick|Standing Leg Curl)/i, null, 1],
-    [/Dumbbell|Cable|Pulldown|Pushdown|^MTS|Lateral Raise \(Machine\)|Leg Curl|Leg Extension|Crunch|Bicep Curl \(Machine\)|Reverse Fly|Peck Fly|Pec Deck|Hip Abduction|Back Extension|Weighted|Concentration|Calf Raise/i, 0, 1]
-  ];
-  // Antes de estas fechas apuntaba el peso de UN brazo: se dobla para tener la suma (reglas de AGENTS.md).
-  const POR_BRAZO = [[/^Iso-Lateral|^Incline Chest Press \(Machine\)/i, '2026-11-12'], [/^(Bicep Curl|Seated Incline Curl|Hammer Curl|Seated Dip)/i, '2026-11-13']];
-
-  /* Carga real de una serie: {kg, falta}. falta = true si no sabemos el peso de la máquina (entonces kg son solo los discos). */
-  window.mgPesoReal = (ejercicio, fecha, kg) => {
-    const discos = (kg || 0) * (POR_BRAZO.some(([re, hasta]) => re.test(ejercicio) && fecha < hasta) ? 2 : 1);
-    const m = MAQUINAS.find(([re]) => re.test(ejercicio));
-    if (!m) return {kg: discos, falta: fecha >= INICIO_MAST && discos > 0};  // en casa todo eran mancuernas
-    return m[1] == null ? {kg: discos, falta: true} : {kg: discos + m[1] * m[2], falta: false};
-  };
-
-  /* Volumen de una sesión (todas sus series, también el calentamiento): kilos × reps.
-     real: con el peso de las máquinas; discos: como lo apunta él; faltan: ejercicios sin peso de máquina conocido. */
-  window.mgVolumen = (sets) => {
-    let real = 0, discos = 0; const faltan = new Set();
-    for (const s of sets) {
-      if (!s.reps || !s.ejercicio) continue;
-      const p = window.mgPesoReal(s.ejercicio, s.fecha, s.kg);
-      real += p.kg * s.reps; discos += (s.kg || 0) * s.reps;
-      if (p.falta) faltan.add(s.ejercicio);
-    }
-    return {real: Math.round(real), discos: Math.round(discos), faltan: [...faltan]};
-  };
-
   /* Notas que Adrià escribe en Hevy: van entre comillas bajo el nombre del ejercicio. Devuelve {"actividad|ejercicio": nota}. */
   window.mgNotas = (crudo) => {
     const out = {};
