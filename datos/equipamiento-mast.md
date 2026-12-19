@@ -25,6 +25,9 @@ En las Iso-Lateral el peso de la etiqueta es por brazo.
 En las de pila de placas (MTS, Select) el número que marcas es la carga: no se suma nada.
 Pendiente: Adrià mandará fotos de más máquinas.
 
+Desde el 2026-12-19 la web enseña en cada entreno el «Volumen real» (discos + máquina, todas las series). La tabla que usa está en `web/analisis.js` (`MAQUINAS`): al confirmar un peso aquí, ponlo también allí.
+Faltan (2026-12-19, Adrià los buscará): HACK SQUAT, LINEAR LEG PRESS, GLUTE DRIVE, SEATED DIP (de discos), SUPER PULLOVER (PANATTA: ¿pila o discos?) y THREE ANGLES TRICEPS (PANATTA, etiqueta en blanco). Barra olímpica: 20 kg (supuesto estándar).
+
 ## Pecho
 - Hammer Iso-Lateral Decline Press (plate) — pectoral inferior
 - Hammer Iso-Lateral Incline Press HG (plate) — pectoral superior + deltoides anterior

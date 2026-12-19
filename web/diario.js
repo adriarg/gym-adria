@@ -76,6 +76,13 @@
       const head = el('div', 'mg-sesion-head');
       head.append(el('h3', 'mg-card-title', S.sesion || 'Entreno'), el('span', 'mg-note', fFecha(S.fecha) + (S.minutos ? ' · ' + S.minutos + ' min' : '') + (S.fecha < '2026-11-02' ? ' · en casa' : ' · Mast')));
       card.append(head);
+      const v = window.mgVolumen([].concat(...S.ej.values()));
+      if (v.real) {
+        const vol = el('p', 'mg-note mg-volumen', 'Volumen real: ' + v.real.toLocaleString('es-ES') + ' kg (solo discos: ' + v.discos.toLocaleString('es-ES') + ' kg)');
+        vol.title = 'Kilos × reps de todas las series, sumando el peso propio de cada máquina';
+        if (v.faltan.length) vol.append(el('small', null, ' · sin el peso de la máquina en: ' + v.faltan.join(', ')));
+        card.append(vol);
+      }
       if (!S.ej.size) card.append(el('p', 'mg-empty', 'Sin series apuntadas.'));
       for (const [nombre, sets] of S.ej) {
         const m = musc(nombre), c = color(m);
