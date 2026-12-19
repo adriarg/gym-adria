@@ -77,6 +77,7 @@ Habla siempre en español y tutea. Adrià no es programador: explícale los resu
 - Todo lo que se aprenda y deba durar va a GitHub (este archivo, `datos/`, `dashboard/`): cada sesión nueva debe arrancar sabiéndolo todo.
 - Cualquier dato nuevo de Adrià, por pequeño que sea (una preferencia, una molestia, una máquina, un cambio de horario…), se apunta en el archivo que toque y se sube a GitHub en ese mismo momento, sin esperar al final de la sesión. Adrià lo repitió el 2026-12-07 («apunta todo en GitHub, ¡siempre!»): también los pesos recomendados y las respuestas del chat.
 - Si la conversación se hace muy larga y empiezas a olvidar cosas, dile a Adrià que abra una nueva: este archivo y el repo lo guardan todo.
+- Relevo de sesión (2026-12-19, lo pidió Adrià): en la 3ª compactación automática, el hook `.claude/hooks/compactaciones.sh` pide escribir `datos/relevos/AAAA-MM-DD-HHMM.md` con lo útil del chat, subirlo, abrir una sesión nueva en este mismo entorno que empiece leyéndolo y ARCHIVAR la vieja. Nunca se borra una sesión: siempre se archiva.
 
 ## Asistente: de Claude Code a Antigravity (2026-12-02)
 - Hasta el 2026-12-02 el proyecto lo llevaba Claude Code; desde entonces lo lleva Google Antigravity (Remote Agents, en la nube, desde el navegador o el móvil). Este archivo es `AGENTS.md` (lo lee Antigravity); `CLAUDE.md` solo lo importa, por si vuelve a Claude.
