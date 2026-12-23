@@ -78,6 +78,15 @@ test('último entreno: una línea por serie de trabajo, sin calentamientos', () 
   assert.deepEqual([...r.ult_series], ['25 kg × 9', '25 kg × 8 (fallo)', '25 kg × 7 (drop set)']);
 });
 
+test('último entreno: el de la misma rutina, aunque haya otro más reciente', () => {
+  assert.ok(rutina.every((r) => /^(Pierna|Torso A|Pierna \+ brazos|Torso B)$/.test(r.bloque)), 'bloque sin nombre de entreno en Hevy');
+  const h = ej('L4').hevy, s = (id, f, name, t) => ({...sesion(id, f, h + '\nSet 1: ' + t), name});
+  const acts = [s(1, '2026-12-15', '2. Upper A', '60 kg x 12'), s(2, '2026-12-18', '4. Upper B', '62.5 kg x 10')];
+  assert.deepEqual([...sug(acts, 'L4').ult_series], ['60 kg × 12']);
+  assert.deepEqual([...sug(acts, 'J2').ult_series], ['62,5 kg × 10']);
+  assert.deepEqual([...sug(acts.slice(1), 'L4').ult_series], ['62,5 kg × 10'], 'sin historial en esa rutina, el más reciente');
+});
+
 test('peso sugerido: solo propone pesos que existen en la máquina del jalón', () => {
   const r = sug([sesion(1, '2026-11-09', 'Lat Pulldown (Cable)\nSet 1: 57.5 kg x 4\nSet 2: 57.5 kg x 3\nSet 3: 57.5 kg x 3')], 'L2');
   const e = ej('L2');

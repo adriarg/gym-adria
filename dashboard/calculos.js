@@ -175,9 +175,12 @@ dash.calc('resumen', {
   }
 });
 
+// Bloque de la rutina → nombre del entreno en Hevy.
+const MG_SESION = {'Pierna': /lower/i, 'Torso A': /upper a/i, 'Pierna + brazos': /mix/i, 'Torso B': /upper b/i};
+
 dash.calc('sugerencias', {
   title: 'Peso de hoy',
-  description: 'Peso sugerido para cada ejercicio de la rutina según tu última sesión en Hevy (doble progresión), o un peso de partida si aún no lo has hecho.',
+  description: 'Peso sugerido para cada ejercicio de la rutina según tu última sesión de esa misma rutina en Hevy (doble progresión), o un peso de partida si aún no lo has hecho.',
   inputs: ['rutina', 'series'],
   fn: (rutina, series) => {
     const porEj = {};
@@ -188,7 +191,9 @@ dash.calc('sugerencias', {
       const inc = r.incremento || 2.5;
       const base = {id: r.id, hevy: r.hevy};
       if (r.peso_inicial == null) return Object.assign(base, {kg: null, origen: 'corporal', ultima_fecha: '', ultimas: '', consejo: 'Con tu peso corporal: busca llegar a ' + hi + ' reps en todas las series.'});
-      const v = porEj[r.hevy] || [];
+      // Solo se compara con la misma rutina (el orden y el cansancio cambian de un día a otro); si nunca lo hizo ahí, con cualquiera.
+      const todas = porEj[r.hevy] || [], misma = todas.filter((s) => MG_SESION[r.bloque] && MG_SESION[r.bloque].test(s.sesion || ''));
+      const v = misma.length ? misma : todas;
       if (!v.length) return Object.assign(base, {kg: r.peso_inicial, origen: 'inicial', ultima_fecha: '', ultimas: '', consejo: 'Peso de partida estimado. Si en la primera serie haces más de ' + hi + ' reps, súbelo; si no llegas a ' + lo + ', bájalo.'});
       const fecha = v.reduce((m, s) => (s.fecha > m ? s.fecha : m), '');
       const dia = v.filter((s) => s.fecha === fecha);
@@ -216,7 +221,7 @@ dash.calc('sugerencias', {
       if (reps.length > 1 && reps[0] - reps[1] >= 3) consejo += ' La 2ª serie cayó de ' + reps[0] + ' a ' + reps[1] + ' reps: descansa ' + r.descanso + ' con el temporizador y deja 1–2 reps en reserva en la 1ª.';
       // Series muy ligeras antes de la primera con el peso tope: calentamientos que no se marcaron en Hevy.
       const primera = Math.min(...enTop.map((s) => s.serie));
-      const ligeras = series.filter((s) => s.mast && s.ejercicio === r.hevy && s.fecha === fecha && s.serie < primera && s.kg != null && s.kg < top * 0.6).length;
+      const ligeras = series.filter((s) => s.mast && s.ejercicio === r.hevy && s.actividad === enTop[0].actividad && s.serie < primera && s.kg != null && s.kg < top * 0.6).length;
       if (ligeras) consejo += ' La última vez hubo ' + ligeras + (ligeras > 1 ? ' series muy ligeras' : ' serie muy ligera') + ' sin marcar: si era calentamiento, márcala como «Warm-up» en Hevy.';
       if (estancado) consejo +=' Llevas 3 sesiones sin mejorar aquí: respeta el descanso de la ficha y llega cerca del fallo en la última serie. Si la próxima tampoco sube, baja un 10 % el peso y vuelve a subir desde ahí.';
       return Object.assign(base, {kg: Math.round(kg * 100) / 100, origen: 'historial', ultima_fecha: fecha, ultimas, ult_series, consejo, estancado});
