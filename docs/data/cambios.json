@@ -1,224 +1,230 @@
 [
- {
-  "fecha": "2026-11-23",
-  "id": "Todos",
-  "cambio": "Cambio de días: lunes Pierna, martes Torso A, jueves Pierna + brazos, viernes Torso B (mismos ejercicios, series y orden)",
-  "motivo": "Hay menos cola en las máquinas de pierna los lunes y de torso los martes. Cada grupo sigue con 2 días entre sesiones; los brazos pasan a martes y jueves (48 h, suficiente). Rodaje suave mejor el sábado, no antes del jueves de pierna."
- },
- {
-  "fecha": "2026-11-19",
-  "id": "L1, L3, J5",
-  "cambio": "Nombres de Hevy corregidos: L1 «MTS Chest Press», L3 «Iso-Lateral Chest Press (Machine)», J5 «Peck Fly (Máquina)»",
-  "motivo": "Son los nombres que Adrià usa de verdad en Hevy; con los antiguos el plan no se emparejaba con lo hecho."
- },
- {
-  "fecha": "2026-11-19",
-  "id": "Todos",
-  "cambio": "Consejos de técnica y de carga añadidos dentro de cada ejercicio, y avisos automáticos en «Peso de hoy» cuando la 2ª serie cae 3 reps o más o hay calentamientos sin marcar",
-  "motivo": "Revisión de todas las sesiones del 2 al 17 de noviembre: la 2ª serie cae mucho (12→8, 11→7) de forma repetida, hay pesos que cambian entre series y series de 0 kg sin marcar como calentamiento."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "L6",
-  "cambio": "Curl predicador alternado → Curl con mancuernas de pie",
-  "motivo": "El predicador le daba dolor en el antebrazo, cerca del codo, y no pasaba de 90°. El curl de pie trabaja las mismas partes del bíceps (cabeza corta y larga, con el braquial de ayuda)."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "L4",
-  "cambio": "El remo del lunes pasa a ser el Remo alto iso-lateral (Hammer High Row), 25 kg por brazo",
-  "motivo": "Es la máquina que usó de verdad en el primer Torso A y le fue bien con 25–27,5 kg por brazo."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "L2",
-  "cambio": "Jalón al pecho: peso de partida 50 kg y saltos de 7,5 kg",
-  "motivo": "La máquina salta de 42,5 a 50 kg. Hizo 50 kg × 13 con margen."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "L3",
-  "cambio": "Press inclinado: peso de partida 20 → 15 kg",
-  "motivo": "Con 20 kg llegó al fallo en la primera serie de trabajo. Técnica: piernas en V y escápulas atrás y abajo."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "L5",
-  "cambio": "Elevaciones laterales en máquina: de cara a la máquina, pecho pegado al respaldo, 20 kg",
-  "motivo": "Sin el pecho pegado el ejercicio era mucho más fácil. En esa máquina el peso que se apunta es el total."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "V7",
-  "cambio": "El último ejercicio del viernes pasa a ser Extensión de tríceps sobre la cabeza con cuerda, 3 × 12–15",
-  "motivo": "La cabeza larga del tríceps se quedaba por debajo de su objetivo de series."
- },
- {
-  "fecha": "2026-11-09",
-  "id": "M8",
-  "cambio": "Nuevo el martes: Abducción de cadera en máquina, 2 × 12–15",
-  "motivo": "El glúteo medio no recibía ningún trabajo."
- },
- {
-  "fecha": "2026-11-10",
-  "id": "M6",
-  "cambio": "Martes: Elevaciones laterales en polea → Elevaciones laterales en máquina (la misma del lunes y el viernes), 3 × 10–15",
-  "motivo": "Las poleas suelen estar ocupadas y la técnica con polea le resultaba confusa. Repetir la misma máquina no resta músculo y hace más fácil ver si progresa."
- },
- {
-  "fecha": "2026-11-10",
-  "id": "M7",
-  "cambio": "Martes: Elevaciones de piernas en paralelas → Crunch en máquina (el mismo del jueves), 3 × 10–15",
-  "motivo": "Le gusta el crunch en máquina y se puede cargar con peso y progresar; en las elevaciones de piernas trabajan sobre todo los flexores de cadera."
- },
- {
-  "fecha": "2026-11-10",
-  "id": "V6",
-  "cambio": "Viernes: Elevaciones laterales pasan a 3 × 10–15 en la máquina Hammer Select (como lunes y martes)",
-  "motivo": "Es el mismo ejercicio en Hevy los tres días; con el mismo rango de reps el peso sugerido vale para todos."
- },
- {
-  "fecha": "2026-11-11",
-  "id": "V8",
-  "cambio": "Viernes: entra la sentadilla con barra libre (3 × 8–10) como primer ejercicio, en el Half Rack donde hace el rumano. El viernes pasa a ser 'Brazos + hombros + sentadilla'.",
-  "motivo": "Su entrenadora quiere que aprenda ya los básicos con barra libre, y así el cuádriceps y el glúteo trabajan 2 días por semana (martes y viernes) en vez de 1. Va al principio, con el cuerpo fresco, y con 2–3 reps en reserva para cuidar la técnica."
- },
- {
-  "fecha": "2026-11-11",
-  "id": "Martes",
-  "cambio": "Martes (Pierna), por orden: sentadilla búlgara 3×8–12, prensa inclinada con pies altos 3×10–12, curl femoral sentado 3×10–12, sentadilla péndulo 2×8–12, peso muerto rumano 2×8–10, crunch 3×10–15, extensión de cuádriceps 2×10–15. Salen abducción de cadera, gemelo sentado y elevaciones laterales.",
-  "motivo": "Lo pide Adrià: un martes de pierna completo, con más glúteo (prensa con pies altos) y trabajo a una pierna (búlgara). La péndulo baja a 2 series porque va cuarta, después de búlgara y prensa."
- },
- {
-  "fecha": "2026-11-11",
-  "id": "Viernes",
-  "cambio": "Viernes (Pierna + brazos), por orden: sentadilla con barra 3×8–10, curl de bíceps MTS 3×8–12, peso muerto convencional 3×5–8, tríceps en máquina de 3 ángulos 3×10–15, hip thrust en Glute Drive 3×8–12, curl inclinado con mancuernas 3×10–15, fondos en máquina 3×8–12. Salen curl martillo, elevaciones laterales y extensión de tríceps con cuerda.",
-  "motivo": "Lo pide Adrià y encaja con su entrenadora: aprender sentadilla y peso muerto con barra libre, y tocar la pierna 2 días por semana. Los básicos con barra van alternados con brazos para llegar más descansado a cada uno, y con 2–3 reps en reserva."
- },
- {
-  "fecha": "2026-11-12",
-  "id": "J8",
-  "cambio": "Jueves: sale el press de hombro iso-lateral (3×8–12) y entra la elevación lateral en polea baja a un brazo (4×12–20) en su lugar.",
-  "motivo": "El hombro delantero ya recibía 10 series efectivas de 4 por todos los press y fondos, y el hombro lateral (prioridad alta) solo 4,5 de 10. Es uno de los ejercicios favoritos de Adrià; la polea mantiene la tensión abajo, donde la mancuerna no carga."
- },
- {
-  "fecha": "2026-11-12",
-  "id": "V11",
-  "cambio": "Viernes: el tríceps en máquina de 3 ángulos se cambia por la extensión de tríceps sobre la cabeza con cuerda (3×10–15), en el mismo puesto.",
-  "motivo": "La cabeza larga del tríceps (prioridad alta) iba en 7 de 10 series efectivas y la lateral y medial sobraban. Por encima de la cabeza la larga trabaja estirada, que es donde más crece (Maeo y otros, 2023). No va el jueves porque Adrià no quiere repetir el viernes lo que trabaja el jueves."
- },
- {
-  "fecha": "2026-11-12",
-  "id": "L7",
-  "cambio": "Lunes: extensión de tríceps sobre la cabeza pasa de 3 a 4 series; elevaciones laterales en máquina de 3 a 4.",
-  "motivo": "Para acercar tríceps largo (9,5 de 10) y hombro lateral a su objetivo sin añadir ejercicios."
- },
- {
-  "fecha": "2026-11-12",
-  "id": "J8",
-  "cambio": "Jueves: elevación lateral en polea pasa de 4 a 5 series.",
-  "motivo": "El hombro lateral (prioridad alta) llega así a 9 de 10 series efectivas; no puede ir el viernes porque se trabaja el jueves."
- },
- {
-  "fecha": "2026-11-24",
-  "id": "L6",
-  "cambio": "Martes: el curl con mancuernas de pie pasa a ser el curl inclinado (que estaba el jueves).",
-  "motivo": "El inclinado trabaja el bíceps estirado (cabeza larga) y rinde más fresco que detrás del curl MTS. El de pie no aportaba nada que no dieran la MTS y el inclinado."
- },
- {
-  "fecha": "2026-11-24",
-  "id": "V4",
-  "cambio": "Jueves: el curl inclinado se sustituye por el curl martillo con mancuernas, 3 × 8–12.",
-  "motivo": "Más braquial y braquiorradial (grosor del brazo y antebrazo). Bíceps sigue por encima del objetivo: cabeza larga ≈12/10, corta ≈10,5/10; braquial 10,5/6, braquiorradial 9/4."
- },
- {
-  "fecha": "2026-11-26",
-  "id": "V8",
-  "cambio": "Sentadilla con barra → Hack squat (Hammer Strength)",
-  "motivo": "A Adrià no le gusta la barra olímpica (le molestó la lumbar y le duele el apoyo en la espalda). Para ganar músculo, máquinas y peso libre dan resultados parecidos (Haugen et al. 2023); manda la constancia."
- },
- {
-  "fecha": "2026-11-26",
-  "id": "V9",
-  "cambio": "Peso muerto con barra → Extensión de espalda a 45° (Back Extension, Hammer Strength)",
-  "motivo": "A Adrià no le gusta la barra olímpica (le molestó la lumbar y le duele el apoyo en la espalda). Para ganar músculo, máquinas y peso libre dan resultados parecidos (Haugen et al. 2023); manda la constancia. El glúteo ya va fuerte con el hip thrust."
- },
- {
-  "fecha": "2026-11-26",
-  "id": "M3",
-  "cambio": "Rumano con barra → Rumano con mancuernas",
-  "motivo": "A Adrià no le gusta la barra olímpica (le molestó la lumbar y le duele el apoyo en la espalda). Para ganar músculo, máquinas y peso libre dan resultados parecidos (Haugen et al. 2023); manda la constancia. Mismo movimiento; con mancuernas sí le gusta."
- },
- {
-  "fecha": "2026-11-26",
-  "id": "V9",
-  "cambio": "Se quita la extensión de espalda (antes peso muerto) sin sustituto. El jueves queda en 6 ejercicios y 18 series.",
-  "motivo": "Sin ella, glúteo (16/4 series), isquios (9,5/4) y lumbar (2,5/1) siguen muy por encima del objetivo: el hip thrust, el rumano, el curl femoral y la prensa ya los cubren. Menos fatiga para el torso del viernes."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "M3",
-  "cambio": "Se quita el peso muerto rumano con mancuernas sin sustituto. El lunes queda en 6 ejercicios.",
-  "motivo": "A Adrià le cargaba la lumbar el movimiento en sí (bisagra de cadera), no solo la barra. Sin él, isquios (7,5/4 series), glúteo (14/4) y lumbar (1,5/1) siguen por encima del objetivo gracias al curl femoral sentado, la prensa con pies altos, la búlgara y el hip thrust."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "L5",
-  "cambio": "Elevaciones laterales en máquina: 4 → 5 series",
-  "motivo": "El hombro lateral (prioridad alta) iba a 9 de 10 series. El 24-11 Adrià ya hizo 5. El lunes es pierna, así que no se repite con el día anterior."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "L7",
-  "cambio": "Extensión de tríceps sobre la cabeza (martes): 4 → 5 series",
-  "motivo": "El tríceps cabeza larga (prioridad alta) iba a 9,5 de 10. Se añade el martes y no el jueves para no cargar el tríceps antes del torso del viernes."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "—",
-  "cambio": "Objetivos de pierna: partes principales de 4 a 8 series, secundarias de 2 a 4; gemelo y sóleo a 0",
-  "motivo": "Adrià quiere «un poco de todo, con más énfasis en el tren superior y aún más en brazos y pecho»: 4 series era solo mantener. Gemelo y sóleo ya los trabaja corriendo."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "—",
-  "cambio": "Regla única de objetivos por prioridad: Alta 10–12 series/semana, Media 6–8, Mantener 4, No necesaria 0",
-  "motivo": "Propuesta de Adrià. Con unas 10 series por semana un músculo crece bien y a partir de ahí cada serie extra aporta menos (Schoenfeld 2017; Pelland 2024); con unas 4 se mantiene. Pecho queda a 8 de 10: se sube en el bloque 2."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "M11",
-  "cambio": "Se añade la extensión de espalda a 45° (Back Extension, Hammer Strength) el lunes: 2 × 12–15, sin peso al principio",
-  "motivo": "Lumbar a «Mantener». Las molestias venían de la carga pesada con barra; fortalecer la lumbar con carga controlada ayuda más que el reposo (Hayden 2021, Cochrane). El lunes, porque el martes es torso."
- },
- {
-  "fecha": "2026-11-30",
-  "id": "—",
-  "cambio": "Tríceps cabeza medial: prioridad Alta → Media",
-  "motivo": "Es profunda y no se ve; trabaja en cualquier extensión de codo y ya va a 11 series. No cambia ningún ejercicio."
- },
- {
-  "fecha": "2026-12-01",
-  "id": "L3",
-  "cambio": "Martes: press inclinado iso-lateral → Super Incline Press (la misma máquina del viernes), 2 × 8–12",
-  "motivo": "Adrià notaba el iso-lateral inclinado igual que el press del ejercicio 1 y no tenía claro qué parte trabajaba. El Super Incline Press trabaja claramente el pecho alto, ya lo domina y repetirlo 2 veces por semana permite ver mejor si progresa. Las series no cambian."
- },
- {
-  "fecha": "2026-12-05",
-  "id": "M7, J7",
-  "cambio": "Crunch en máquina sin drop set",
-  "motivo": "Adrià lo probó el 2026-12-04: llega al fallo con la lumbar ya cargada y no le gustó seguir. Los abdominales son prioridad 4."
- },
- {
-  "fecha": "2026-12-07",
-  "id": "J*, V*",
-  "cambio": "Solo esta semana (vacaciones del miércoles 9 al domingo 13): lunes Torso B (J*) y martes Pierna + brazos (V*). No se hacen la pierna del lunes (M*) ni el Torso A (L*). Desde el 14 vuelve la semana normal.",
-  "motivo": "Con 2 días, J + V dan más series a lo prioritario (brazos 12 directas frente a 8, pecho 6 frente a 5) que M + L, y cumplen la regla de no repetir músculo en días seguidos (como jueves → viernes, al revés). Una semana a medias no hace perder músculo (Ogasawara 2013: parones de 3 semanas cada 6, mismo crecimiento)."
- },
- {
-  "fecha": "2026-12-18",
-  "id": "—",
-  "cambio": "Se quita la semana de descarga del 21 de diciembre: esa semana, rutina normal.",
-  "motivo": "Es principiante y sigue subiendo peso casi cada semana; la semana del 7 ya fue casi de descanso (1 entreno) y el corte en la mano ya baja cargas. Una descarga no aporta más músculo (Coleman 2024); se hará solo si aparecen señales de cansancio acumulado."
- }
+  {
+    "fecha": "2026-11-23",
+    "id": "Todos",
+    "cambio": "Cambio de días: lunes Pierna, martes Torso A, jueves Pierna + brazos, viernes Torso B (mismos ejercicios, series y orden)",
+    "motivo": "Hay menos cola en las máquinas de pierna los lunes y de torso los martes. Cada grupo sigue con 2 días entre sesiones; los brazos pasan a martes y jueves (48 h, suficiente). Rodaje suave mejor el sábado, no antes del jueves de pierna."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "L1, L3, J5",
+    "cambio": "Nombres de Hevy corregidos: L1 «MTS Chest Press», L3 «Iso-Lateral Chest Press (Machine)», J5 «Peck Fly (Máquina)»",
+    "motivo": "Son los nombres que Adrià usa de verdad en Hevy; con los antiguos el plan no se emparejaba con lo hecho."
+  },
+  {
+    "fecha": "2026-11-19",
+    "id": "Todos",
+    "cambio": "Consejos de técnica y de carga añadidos dentro de cada ejercicio, y avisos automáticos en «Peso de hoy» cuando la 2ª serie cae 3 reps o más o hay calentamientos sin marcar",
+    "motivo": "Revisión de todas las sesiones del 2 al 17 de noviembre: la 2ª serie cae mucho (12→8, 11→7) de forma repetida, hay pesos que cambian entre series y series de 0 kg sin marcar como calentamiento."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "L6",
+    "cambio": "Curl predicador alternado → Curl con mancuernas de pie",
+    "motivo": "El predicador le daba dolor en el antebrazo, cerca del codo, y no pasaba de 90°. El curl de pie trabaja las mismas partes del bíceps (cabeza corta y larga, con el braquial de ayuda)."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "L4",
+    "cambio": "El remo del lunes pasa a ser el Remo alto iso-lateral (Hammer High Row), 25 kg por brazo",
+    "motivo": "Es la máquina que usó de verdad en el primer Torso A y le fue bien con 25–27,5 kg por brazo."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "L2",
+    "cambio": "Jalón al pecho: peso de partida 50 kg y saltos de 7,5 kg",
+    "motivo": "La máquina salta de 42,5 a 50 kg. Hizo 50 kg × 13 con margen."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "L3",
+    "cambio": "Press inclinado: peso de partida 20 → 15 kg",
+    "motivo": "Con 20 kg llegó al fallo en la primera serie de trabajo. Técnica: piernas en V y escápulas atrás y abajo."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "L5",
+    "cambio": "Elevaciones laterales en máquina: de cara a la máquina, pecho pegado al respaldo, 20 kg",
+    "motivo": "Sin el pecho pegado el ejercicio era mucho más fácil. En esa máquina el peso que se apunta es el total."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "V7",
+    "cambio": "El último ejercicio del viernes pasa a ser Extensión de tríceps sobre la cabeza con cuerda, 3 × 12–15",
+    "motivo": "La cabeza larga del tríceps se quedaba por debajo de su objetivo de series."
+  },
+  {
+    "fecha": "2026-11-09",
+    "id": "M8",
+    "cambio": "Nuevo el martes: Abducción de cadera en máquina, 2 × 12–15",
+    "motivo": "El glúteo medio no recibía ningún trabajo."
+  },
+  {
+    "fecha": "2026-11-10",
+    "id": "M6",
+    "cambio": "Martes: Elevaciones laterales en polea → Elevaciones laterales en máquina (la misma del lunes y el viernes), 3 × 10–15",
+    "motivo": "Las poleas suelen estar ocupadas y la técnica con polea le resultaba confusa. Repetir la misma máquina no resta músculo y hace más fácil ver si progresa."
+  },
+  {
+    "fecha": "2026-11-10",
+    "id": "M7",
+    "cambio": "Martes: Elevaciones de piernas en paralelas → Crunch en máquina (el mismo del jueves), 3 × 10–15",
+    "motivo": "Le gusta el crunch en máquina y se puede cargar con peso y progresar; en las elevaciones de piernas trabajan sobre todo los flexores de cadera."
+  },
+  {
+    "fecha": "2026-11-10",
+    "id": "V6",
+    "cambio": "Viernes: Elevaciones laterales pasan a 3 × 10–15 en la máquina Hammer Select (como lunes y martes)",
+    "motivo": "Es el mismo ejercicio en Hevy los tres días; con el mismo rango de reps el peso sugerido vale para todos."
+  },
+  {
+    "fecha": "2026-11-11",
+    "id": "V8",
+    "cambio": "Viernes: entra la sentadilla con barra libre (3 × 8–10) como primer ejercicio, en el Half Rack donde hace el rumano. El viernes pasa a ser 'Brazos + hombros + sentadilla'.",
+    "motivo": "Su entrenadora quiere que aprenda ya los básicos con barra libre, y así el cuádriceps y el glúteo trabajan 2 días por semana (martes y viernes) en vez de 1. Va al principio, con el cuerpo fresco, y con 2–3 reps en reserva para cuidar la técnica."
+  },
+  {
+    "fecha": "2026-11-11",
+    "id": "Martes",
+    "cambio": "Martes (Pierna), por orden: sentadilla búlgara 3×8–12, prensa inclinada con pies altos 3×10–12, curl femoral sentado 3×10–12, sentadilla péndulo 2×8–12, peso muerto rumano 2×8–10, crunch 3×10–15, extensión de cuádriceps 2×10–15. Salen abducción de cadera, gemelo sentado y elevaciones laterales.",
+    "motivo": "Lo pide Adrià: un martes de pierna completo, con más glúteo (prensa con pies altos) y trabajo a una pierna (búlgara). La péndulo baja a 2 series porque va cuarta, después de búlgara y prensa."
+  },
+  {
+    "fecha": "2026-11-11",
+    "id": "Viernes",
+    "cambio": "Viernes (Pierna + brazos), por orden: sentadilla con barra 3×8–10, curl de bíceps MTS 3×8–12, peso muerto convencional 3×5–8, tríceps en máquina de 3 ángulos 3×10–15, hip thrust en Glute Drive 3×8–12, curl inclinado con mancuernas 3×10–15, fondos en máquina 3×8–12. Salen curl martillo, elevaciones laterales y extensión de tríceps con cuerda.",
+    "motivo": "Lo pide Adrià y encaja con su entrenadora: aprender sentadilla y peso muerto con barra libre, y tocar la pierna 2 días por semana. Los básicos con barra van alternados con brazos para llegar más descansado a cada uno, y con 2–3 reps en reserva."
+  },
+  {
+    "fecha": "2026-11-12",
+    "id": "J8",
+    "cambio": "Jueves: sale el press de hombro iso-lateral (3×8–12) y entra la elevación lateral en polea baja a un brazo (4×12–20) en su lugar.",
+    "motivo": "El hombro delantero ya recibía 10 series efectivas de 4 por todos los press y fondos, y el hombro lateral (prioridad alta) solo 4,5 de 10. Es uno de los ejercicios favoritos de Adrià; la polea mantiene la tensión abajo, donde la mancuerna no carga."
+  },
+  {
+    "fecha": "2026-11-12",
+    "id": "V11",
+    "cambio": "Viernes: el tríceps en máquina de 3 ángulos se cambia por la extensión de tríceps sobre la cabeza con cuerda (3×10–15), en el mismo puesto.",
+    "motivo": "La cabeza larga del tríceps (prioridad alta) iba en 7 de 10 series efectivas y la lateral y medial sobraban. Por encima de la cabeza la larga trabaja estirada, que es donde más crece (Maeo y otros, 2023). No va el jueves porque Adrià no quiere repetir el viernes lo que trabaja el jueves."
+  },
+  {
+    "fecha": "2026-11-12",
+    "id": "L7",
+    "cambio": "Lunes: extensión de tríceps sobre la cabeza pasa de 3 a 4 series; elevaciones laterales en máquina de 3 a 4.",
+    "motivo": "Para acercar tríceps largo (9,5 de 10) y hombro lateral a su objetivo sin añadir ejercicios."
+  },
+  {
+    "fecha": "2026-11-12",
+    "id": "J8",
+    "cambio": "Jueves: elevación lateral en polea pasa de 4 a 5 series.",
+    "motivo": "El hombro lateral (prioridad alta) llega así a 9 de 10 series efectivas; no puede ir el viernes porque se trabaja el jueves."
+  },
+  {
+    "fecha": "2026-11-24",
+    "id": "L6",
+    "cambio": "Martes: el curl con mancuernas de pie pasa a ser el curl inclinado (que estaba el jueves).",
+    "motivo": "El inclinado trabaja el bíceps estirado (cabeza larga) y rinde más fresco que detrás del curl MTS. El de pie no aportaba nada que no dieran la MTS y el inclinado."
+  },
+  {
+    "fecha": "2026-11-24",
+    "id": "V4",
+    "cambio": "Jueves: el curl inclinado se sustituye por el curl martillo con mancuernas, 3 × 8–12.",
+    "motivo": "Más braquial y braquiorradial (grosor del brazo y antebrazo). Bíceps sigue por encima del objetivo: cabeza larga ≈12/10, corta ≈10,5/10; braquial 10,5/6, braquiorradial 9/4."
+  },
+  {
+    "fecha": "2026-11-26",
+    "id": "V8",
+    "cambio": "Sentadilla con barra → Hack squat (Hammer Strength)",
+    "motivo": "A Adrià no le gusta la barra olímpica (le molestó la lumbar y le duele el apoyo en la espalda). Para ganar músculo, máquinas y peso libre dan resultados parecidos (Haugen et al. 2023); manda la constancia."
+  },
+  {
+    "fecha": "2026-11-26",
+    "id": "V9",
+    "cambio": "Peso muerto con barra → Extensión de espalda a 45° (Back Extension, Hammer Strength)",
+    "motivo": "A Adrià no le gusta la barra olímpica (le molestó la lumbar y le duele el apoyo en la espalda). Para ganar músculo, máquinas y peso libre dan resultados parecidos (Haugen et al. 2023); manda la constancia. El glúteo ya va fuerte con el hip thrust."
+  },
+  {
+    "fecha": "2026-11-26",
+    "id": "M3",
+    "cambio": "Rumano con barra → Rumano con mancuernas",
+    "motivo": "A Adrià no le gusta la barra olímpica (le molestó la lumbar y le duele el apoyo en la espalda). Para ganar músculo, máquinas y peso libre dan resultados parecidos (Haugen et al. 2023); manda la constancia. Mismo movimiento; con mancuernas sí le gusta."
+  },
+  {
+    "fecha": "2026-11-26",
+    "id": "V9",
+    "cambio": "Se quita la extensión de espalda (antes peso muerto) sin sustituto. El jueves queda en 6 ejercicios y 18 series.",
+    "motivo": "Sin ella, glúteo (16/4 series), isquios (9,5/4) y lumbar (2,5/1) siguen muy por encima del objetivo: el hip thrust, el rumano, el curl femoral y la prensa ya los cubren. Menos fatiga para el torso del viernes."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "M3",
+    "cambio": "Se quita el peso muerto rumano con mancuernas sin sustituto. El lunes queda en 6 ejercicios.",
+    "motivo": "A Adrià le cargaba la lumbar el movimiento en sí (bisagra de cadera), no solo la barra. Sin él, isquios (7,5/4 series), glúteo (14/4) y lumbar (1,5/1) siguen por encima del objetivo gracias al curl femoral sentado, la prensa con pies altos, la búlgara y el hip thrust."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "L5",
+    "cambio": "Elevaciones laterales en máquina: 4 → 5 series",
+    "motivo": "El hombro lateral (prioridad alta) iba a 9 de 10 series. El 24-11 Adrià ya hizo 5. El lunes es pierna, así que no se repite con el día anterior."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "L7",
+    "cambio": "Extensión de tríceps sobre la cabeza (martes): 4 → 5 series",
+    "motivo": "El tríceps cabeza larga (prioridad alta) iba a 9,5 de 10. Se añade el martes y no el jueves para no cargar el tríceps antes del torso del viernes."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "—",
+    "cambio": "Objetivos de pierna: partes principales de 4 a 8 series, secundarias de 2 a 4; gemelo y sóleo a 0",
+    "motivo": "Adrià quiere «un poco de todo, con más énfasis en el tren superior y aún más en brazos y pecho»: 4 series era solo mantener. Gemelo y sóleo ya los trabaja corriendo."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "—",
+    "cambio": "Regla única de objetivos por prioridad: Alta 10–12 series/semana, Media 6–8, Mantener 4, No necesaria 0",
+    "motivo": "Propuesta de Adrià. Con unas 10 series por semana un músculo crece bien y a partir de ahí cada serie extra aporta menos (Schoenfeld 2017; Pelland 2024); con unas 4 se mantiene. Pecho queda a 8 de 10: se sube en el bloque 2."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "M11",
+    "cambio": "Se añade la extensión de espalda a 45° (Back Extension, Hammer Strength) el lunes: 2 × 12–15, sin peso al principio",
+    "motivo": "Lumbar a «Mantener». Las molestias venían de la carga pesada con barra; fortalecer la lumbar con carga controlada ayuda más que el reposo (Hayden 2021, Cochrane). El lunes, porque el martes es torso."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "—",
+    "cambio": "Tríceps cabeza medial: prioridad Alta → Media",
+    "motivo": "Es profunda y no se ve; trabaja en cualquier extensión de codo y ya va a 11 series. No cambia ningún ejercicio."
+  },
+  {
+    "fecha": "2026-12-01",
+    "id": "L3",
+    "cambio": "Martes: press inclinado iso-lateral → Super Incline Press (la misma máquina del viernes), 2 × 8–12",
+    "motivo": "Adrià notaba el iso-lateral inclinado igual que el press del ejercicio 1 y no tenía claro qué parte trabajaba. El Super Incline Press trabaja claramente el pecho alto, ya lo domina y repetirlo 2 veces por semana permite ver mejor si progresa. Las series no cambian."
+  },
+  {
+    "fecha": "2026-12-05",
+    "id": "M7, J7",
+    "cambio": "Crunch en máquina sin drop set",
+    "motivo": "Adrià lo probó el 2026-12-04: llega al fallo con la lumbar ya cargada y no le gustó seguir. Los abdominales son prioridad 4."
+  },
+  {
+    "fecha": "2026-12-07",
+    "id": "J*, V*",
+    "cambio": "Solo esta semana (vacaciones del miércoles 9 al domingo 13): lunes Torso B (J*) y martes Pierna + brazos (V*). No se hacen la pierna del lunes (M*) ni el Torso A (L*). Desde el 14 vuelve la semana normal.",
+    "motivo": "Con 2 días, J + V dan más series a lo prioritario (brazos 12 directas frente a 8, pecho 6 frente a 5) que M + L, y cumplen la regla de no repetir músculo en días seguidos (como jueves → viernes, al revés). Una semana a medias no hace perder músculo (Ogasawara 2013: parones de 3 semanas cada 6, mismo crecimiento)."
+  },
+  {
+    "fecha": "2026-12-18",
+    "id": "—",
+    "cambio": "Se quita la semana de descarga del 21 de diciembre: esa semana, rutina normal.",
+    "motivo": "Es principiante y sigue subiendo peso casi cada semana; la semana del 7 ya fue casi de descanso (1 entreno) y el corte en la mano ya baja cargas. Una descarga no aporta más músculo (Coleman 2024); se hará solo si aparecen señales de cansancio acumulado."
+  },
+  {
+    "fecha": "2026-12-23",
+    "id": "L2, L6",
+    "cambio": "Temporal, solo mientras dure el corte de la mano: Super Pullover en lugar del jalón y curl MTS en lugar del curl inclinado.",
+    "motivo": "Con la mano derecha no puede agarrar la barra del jalón ni una mancuerna. Al curar, vuelven los ejercicios de siempre."
+  }
 ]
