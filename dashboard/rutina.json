@@ -572,7 +572,7 @@
     "series": 3,
     "reps": "10–15",
     "descanso": "90 s",
-    "nota": "Altura de la máquina: 7. Pesos de la pila: 48,5 · 54 · 59,5 · 65 kg; cuando hagas 15 en las 3, pasa a 59,5. Mismo peso en las 3 series. Abre despacio: lo que más hace crecer es la parte con el pecho estirado. No hace falta aguantar con las manos juntas; si pausas, 1 s con los brazos abiertos. Mientras dure el corte: empuja con la palma derecha abierta, sin cerrarla.",
+    "nota": "Altura de la máquina: 7. Pesos de la pila: 48,5 · 54 · 59,5 · 65 kg; cuando hagas 15 en las 3, pasa a la siguiente. Mismo peso en las 3 series. Abre despacio: lo que más hace crecer es la parte con el pecho estirado. No hace falta aguantar con las manos juntas; si pausas, 1 s con los brazos abiertos. Mientras dure el corte: empuja con la palma derecha abierta, sin cerrarla.",
     "principal": [
       "pec_est",
       "pec_cost"
@@ -603,7 +603,7 @@
     "series": 3,
     "reps": "12–20",
     "descanso": "60–90 s",
-    "nota": "Pecho contra el respaldo y brazos casi estirados. Palmas abiertas apoyadas en la barra metálica, mirando a los lados: no cojas el mango. Un solo peso para las 3 series: no bajes en la 2ª, deja que bajen las reps. Con 3 × 20 ya toca subir a la siguiente placa (33 kg).",
+    "nota": "Pecho contra el respaldo y brazos casi estirados. Palmas abiertas apoyadas en la barra metálica, mirando a los lados: no cojas el mango. Un solo peso para las 3 series: no bajes en la 2ª, deja que bajen las reps. Cuando hagas 3 × 20, sube a la siguiente placa.",
     "principal": [
       "del_post"
     ],
